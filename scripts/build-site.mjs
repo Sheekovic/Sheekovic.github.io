@@ -47,12 +47,12 @@ function siteHeader(details) {
   const toolsActive = details.kind === "tool" || details.kind === "tools";
   return `<header class="site-header" data-site-shell>
     <div class="site-header__inner">
-      <a class="site-brand" href="/" aria-label="Sheekovic home"><span class="site-brand__mark" aria-hidden="true">S</span><span>Sheekovic <small>Lab</small></span></a>
+      <a class="site-brand" href="/" aria-label="Sheekovic home"><span class="site-brand__mark" aria-hidden="true">S</span><span>Sheekovic</span></a>
       <button class="site-menu-button" type="button" aria-expanded="false" aria-controls="site-navigation"><span class="sr-only">Toggle navigation</span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
       <nav class="site-navigation" id="site-navigation" aria-label="Primary navigation">
         ${navigationLink("/", "Home", details.kind === "home")}
         ${navigationLink("/tools.html", "Tools", toolsActive)}
-        ${navigationLink("/github.html", "Projects", details.filename === "github.html")}
+        ${navigationLink("/#projects", "Projects", false)}
         ${navigationLink("/acrossboard.html", "AcrossBoard", details.normalized.startsWith("acrossboard"))}
         <a href="https://github.com/Sheekovic" target="_blank" rel="noopener noreferrer">GitHub</a>
         <button class="site-theme-button" id="site-theme-toggle" type="button" aria-label="Switch color theme"><span aria-hidden="true">◐</span><span class="site-theme-label">Theme</span></button>
@@ -64,7 +64,7 @@ function siteHeader(details) {
 function siteFooter() {
   return `<footer class="site-footer" data-site-shell>
     <div class="site-footer__inner">
-      <div><strong>Sheekovic Lab</strong><p>A personal space for learning, building, and useful experiments.</p></div>
+      <div><strong>Sheekovic</strong><p>Software by Ahmed F. Wahballah.</p></div>
       <nav aria-label="Footer navigation"><a href="/tools.html">Tools</a><a href="/sitemap.html">Sitemap</a><a href="https://github.com/Sheekovic" target="_blank" rel="noopener noreferrer">GitHub</a></nav>
       <small>© ${new Date().getUTCFullYear()} Ahmed F. Wahballah</small>
     </div>
@@ -102,6 +102,8 @@ async function walk(directory) {
 
 function injectSharedAssets(html, pagePath) {
   const details = pageDetails(pagePath);
+  // The portfolio has its own navigation and needs no tool scripts.
+  if (details.kind === "home") return html;
   let output = decorateBody(html, details);
 
   if (!output.includes('/assets/css/site.css')) {
@@ -133,6 +135,8 @@ async function buildPages() {
 async function assertBuild() {
   const requiredFiles = [
     "index.html",
+    "portfolio/social.jpg",
+    "portfolio/Ahmed-Wahballah-CV.pdf",
     "tools.html",
     "youtube.html",
     "404.html",
@@ -211,6 +215,8 @@ async function assertBuild() {
       if (/^[a-z]+:/i.test(rawReference)) {
         const siteOrigin = "https://sheekovic.github.io/";
         if (!rawReference.startsWith(siteOrigin)) continue;
+        // These GitHub Pages deployments belong to separate repositories.
+        if (["/QuiverDL/", "/VibeRa-Studio/"].includes(new URL(rawReference).pathname)) continue;
       }
       const reference = rawReference.split(/[?#]/, 1)[0];
       if (!reference || reference.includes('${')) continue;

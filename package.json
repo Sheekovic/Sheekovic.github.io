@@ -1,7 +1,7 @@
 {
     "name": "sheekovic-site",
     "version": "1.0.0",
-    "description": "Sheekovic's personal space for learning, experiments, and useful web tools",
+    "description": "Ahmed F. Wahballah's software portfolio and browser tools",
     "type": "module",
     "scripts": {
         "build": "node scripts/build-site.mjs",

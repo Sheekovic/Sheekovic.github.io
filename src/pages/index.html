@@ -1,68 +1,226 @@
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sheekovic Lab — Build, Learn, Experiment</title>
-  <meta name="description" content="Ahmed F. Wahballah's personal lab for learning, building useful web tools, and sharing software experiments.">
+  <title>Ahmed F. Wahballah (Sheekovic) | Software Developer &amp; Reverse Engineer</title>
+  <meta name="description" content="Ahmed F. Wahballah (Sheekovic) is a software developer and reverse engineer in Egypt. Explore ja4ke, Proteus Browser, QuiverDL and VibeRa Studio.">
   <meta name="author" content="Ahmed F. Wahballah">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="theme-color" content="#090b10">
   <link rel="canonical" href="https://sheekovic.github.io/">
-  <link rel="icon" href="/images/favicon.ico">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Sheekovic Lab">
-  <meta property="og:description" content="A personal space for useful tools, code experiments, and continuous learning.">
+  <link rel="icon" href="/portfolio/mark.svg">
+  <link rel="preload" href="/portfolio/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/portfolio.css">
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Sheekovic">
+  <meta property="og:title" content="Ahmed F. Wahballah | Software Developer &amp; Reverse Engineer">
+  <meta property="og:description" content="Ahmed F. Wahballah (Sheekovic) is a software developer and reverse engineer in Egypt. Explore ja4ke, Proteus Browser, QuiverDL and VibeRa Studio.">
   <meta property="og:url" content="https://sheekovic.github.io/">
-  <meta property="og:image" content="https://avatars.githubusercontent.com/u/78682787?v=4">
+  <meta property="og:image" content="https://sheekovic.github.io/portfolio/social.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ahmed F. Wahballah, known as Sheekovic, and four open-source projects">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@Sheekovic">
+  <meta name="twitter:image" content="https://sheekovic.github.io/portfolio/social.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://sheekovic.github.io/#website",
+      "name": "Sheekovic",
+      "url": "https://sheekovic.github.io/"
+    },
+    {
+      "@type": "ProfilePage",
+      "url": "https://sheekovic.github.io/",
+      "isPartOf": {
+        "@id": "https://sheekovic.github.io/#website"
+      },
+      "mainEntity": {
+        "@id": "https://sheekovic.github.io/#person"
+      },
+      "hasPart": [
+        {
+          "@id": "https://ja4ke.com/"
+        },
+        {
+          "@id": "https://proteus-browser.com/"
+        },
+        {
+          "@id": "https://sheekovic.github.io/QuiverDL/"
+        },
+        {
+          "@id": "https://sheekovic.github.io/VibeRa-Studio/"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://sheekovic.github.io/#person",
+      "name": "Ahmed F. Wahballah",
+      "alternateName": "Sheekovic",
+      "url": "https://sheekovic.github.io/",
+      "jobTitle": "Software Developer and Reverse Engineer",
+      "sameAs": [
+        "https://github.com/Sheekovic",
+        "https://www.linkedin.com/in/sheekovic/",
+        "https://x.com/Sheekovic"
+      ],
+      "knowsAbout": [
+        "Python",
+        "Rust",
+        "C++",
+        "TypeScript",
+        "Reverse engineering",
+        "Audio software"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://ja4ke.com/",
+      "name": "ja4ke",
+      "url": "https://ja4ke.com/",
+      "description": "A Python HTTP client that reproduces how browsers handle TLS and HTTP/2.",
+      "codeRepository": "https://github.com/Sheekovic/ja4ke",
+      "author": {
+        "@id": "https://sheekovic.github.io/#person"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://proteus-browser.com/",
+      "name": "Proteus Browser",
+      "url": "https://proteus-browser.com/",
+      "description": "A Chromium browser that keeps cookies and device settings separate for each profile.",
+      "codeRepository": "https://github.com/Sheekovic/Proteus-Browser",
+      "author": {
+        "@id": "https://sheekovic.github.io/#person"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://sheekovic.github.io/QuiverDL/",
+      "name": "QuiverDL",
+      "url": "https://sheekovic.github.io/QuiverDL/",
+      "description": "A Windows download manager with a native Rust engine and live transfer stats.",
+      "codeRepository": "https://github.com/Sheekovic/QuiverDL",
+      "author": {
+        "@id": "https://sheekovic.github.io/#person"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://sheekovic.github.io/VibeRa-Studio/",
+      "name": "VibeRa Studio",
+      "url": "https://sheekovic.github.io/VibeRa-Studio/",
+      "description": "A free digital audio workstation for making beats and arranging tracks on Windows.",
+      "codeRepository": "https://github.com/Sheekovic/VibeRa-Studio",
+      "author": {
+        "@id": "https://sheekovic.github.io/#person"
+      }
+    }
+  ]
+}
+  </script>
 </head>
-<body>
-  <main>
-    <section class="home-hero" aria-labelledby="home-title">
-      <div class="home-hero__copy">
-        <p class="eyebrow"><span></span> Personal learning space</p>
-        <h1 id="home-title">Ideas become<br><em>working tools.</em></h1>
-        <p class="home-hero__lead">I'm Ahmed F. Wahballah — a developer and musician using this space to learn in public, test ideas, and turn small experiments into useful software.</p>
-        <div class="button-row">
-          <a class="site-button site-button--primary" href="/tools.html">Explore the tools <span aria-hidden="true">→</span></a>
-          <a class="site-button" href="https://github.com/Sheekovic" target="_blank" rel="noopener noreferrer">View GitHub</a>
+<body id="home">
+  <svg width="0" height="0" class="symbols" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+  </svg>
+  <a href="#main" class="skip">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#home"><img src="/portfolio/mark.svg" width="34" height="34" alt="">Sheekovic</a>
+      <nav aria-label="Main">
+        <a href="#home">Home</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="button cv" href="/portfolio/Ahmed-Wahballah-CV.pdf" download>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 15v5h18v-5"/></svg>Download CV
+      </a>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <section class="intro" aria-labelledby="name">
+      <div class="copy">
+        <p class="hello">Hi, I'm</p>
+        <h1 id="name">Ahmed F. Wahballah<span>.</span></h1>
+        <p class="role">Software Developer &amp; Reverse Engineer</p>
+        <p class="summary">I’m based in Egypt. I build open-source networking tools, desktop apps and music production software.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">View projects <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
+          <a href="https://github.com/Sheekovic" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="solid"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.6c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.97.1-.75.4-1.26.74-1.55-2.58-.3-5.29-1.29-5.29-5.74 0-1.27.45-2.3 1.2-3.12-.12-.29-.52-1.47.11-3.07 0 0 .98-.31 3.2 1.19a11 11 0 0 1 5.82 0c2.22-1.5 3.19-1.19 3.19-1.19.64 1.6.24 2.78.12 3.07.74.82 1.19 1.85 1.19 3.12 0 4.46-2.72 5.44-5.3 5.73.42.36.79 1.07.79 2.16v3.17c0 .31.2.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/sheekovic/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" class="solid"><path fill-rule="evenodd" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2M4 9h3.3v11H4zM3.8 5.6a1.9 1.9 0 1 0 3.8 0 1.9 1.9 0 1 0-3.8 0M10 9v11h3.3v-5.6c0-3.2 3.7-3.5 3.7 0V20h3.3v-6.5c0-5.7-5.1-5.6-7-3V9Z"/></svg></a>
+          <a href="mailto:sheekovic@gmail.com" aria-label="Email Ahmed"><svg aria-hidden="true"><use href="#mail"/></svg></a>
         </div>
-        <ul class="hero-stats" aria-label="Site highlights">
-          <li><strong>31+</strong><span>browser tools</span></li>
-          <li><strong>100%</strong><span>GitHub Pages</span></li>
-          <li><strong>Always</strong><span>learning</span></li>
-        </ul>
       </div>
-      <div class="home-hero__visual" aria-label="Ahmed F. Wahballah profile">
-        <div class="profile-orbit" aria-hidden="true"></div>
-        <img src="https://avatars.githubusercontent.com/u/78682787?v=4" alt="Ahmed F. Wahballah" width="460" height="460" fetchpriority="high">
-        <div class="status-card"><span></span><div><small>Current mode</small><strong>Building & learning</strong></div></div>
-        <div class="code-card" aria-hidden="true"><span>experiment.js</span><code>idea → build → learn → repeat</code></div>
+      <div class="art" aria-hidden="true"><img src="/portfolio/knot.webp" width="540" height="450" alt="" fetchpriority="high"></div>
+    </section>
+    <section id="projects">
+      <div class="heading"><h2>Featured projects<span>.</span></h2><a href="https://github.com/Sheekovic?tab=repositories">All repositories <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+      <div class="grid">
+        <article class="ja4ke">
+          <div class="visual">
+            <img class="pattern" src="/portfolio/rings.webp" alt="" width="300" height="130">
+            <img class="logo" src="/portfolio/ja4ke.png" alt="" width="56" height="56">
+          </div>
+          <h3><a href="https://ja4ke.com/">ja4ke <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+          <p>A Python HTTP client that reproduces how browsers handle TLS and HTTP/2.</p>
+          <div class="stack"><span>Python</span><span>Rust</span></div>
+          <a class="source" href="https://github.com/Sheekovic/ja4ke" aria-label="ja4ke source on GitHub">Source code <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </article>
+        <article class="proteus">
+          <div class="visual">
+            <img class="pattern" src="/portfolio/globe.webp" alt="" width="300" height="130">
+            <img class="logo" src="/portfolio/proteus.png" alt="" width="56" height="56">
+          </div>
+          <h3><a href="https://proteus-browser.com/">Proteus Browser <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+          <p>A Chromium browser that keeps cookies and device settings separate for each profile.</p>
+          <div class="stack"><span>Chromium</span><span>TypeScript</span></div>
+          <a class="source" href="https://github.com/Sheekovic/Proteus-Browser" aria-label="Proteus Browser source on GitHub">Source code <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </article>
+        <article class="quiver">
+          <div class="visual">
+            <img class="pattern" src="/portfolio/speed.webp" alt="" width="300" height="130">
+            <img class="logo" src="/portfolio/quiver.png" alt="" width="56" height="56">
+          </div>
+          <h3><a href="https://sheekovic.github.io/QuiverDL/">QuiverDL <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+          <p>A Windows download manager with a native Rust engine and live transfer stats.</p>
+          <div class="stack"><span>Rust</span><span>Tauri</span><span>React</span></div>
+          <a class="source" href="https://github.com/Sheekovic/QuiverDL" aria-label="QuiverDL source on GitHub">Source code <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </article>
+        <article class="vibera">
+          <div class="visual">
+            <img class="pattern" src="/portfolio/wave.webp" alt="" width="300" height="130">
+            <img class="logo" src="/portfolio/vibera.png" alt="" width="56" height="56">
+          </div>
+          <h3><a href="https://sheekovic.github.io/VibeRa-Studio/">VibeRa Studio <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+          <p>A free digital audio workstation for making beats and arranging tracks on Windows.</p>
+          <div class="stack"><span>C++</span><span>Audio</span></div>
+          <a class="source" href="https://github.com/Sheekovic/VibeRa-Studio" aria-label="VibeRa Studio source on GitHub">Source code <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </article>
       </div>
     </section>
-
-    <section class="home-section" aria-labelledby="featured-tools-title">
-      <div class="section-heading">
-        <div><p class="eyebrow"><span></span> Useful experiments</p><h2 id="featured-tools-title">Featured tools</h2></div>
-        <a href="/tools.html">View all tools <span aria-hidden="true">→</span></a>
-      </div>
-      <div id="tool-list" class="tool-grid" data-tool-limit="6"></div>
-    </section>
-
-    <section class="home-section learning-section" aria-labelledby="learning-title">
-      <div><p class="eyebrow"><span></span> The point of this place</p><h2 id="learning-title">Performance and reliability before feature count.</h2></div>
-      <div class="learning-grid">
-        <article><span>01</span><h3>Build small</h3><p>Start with a clear problem and the smallest useful version.</p></article>
-        <article><span>02</span><h3>Measure honestly</h3><p>Test the real behavior, especially on mobile and slower connections.</p></article>
-        <article><span>03</span><h3>Share the lesson</h3><p>Keep the code open so every experiment can teach something.</p></article>
+    <section id="about" class="lower">
+      <h2>About me<span>.</span></h2>
+      <div>
+        <p>I’m Ahmed, a self-taught developer and musician. Online, I go by Sheekovic. I like working out how software behaves under the hood. That curiosity led me to study how browsers connect to servers and to build ja4ke in Python and Rust.</p>
+        <p>Music gave me a different problem to solve. I wanted anyone with a Windows PC to be able to make a track without paying for studio software. That’s why I built VibeRa Studio and made it free and open source.</p>
       </div>
     </section>
-
-    <section class="home-cta" aria-labelledby="cta-title">
-      <div><p class="eyebrow"><span></span> Open source workspace</p><h2 id="cta-title">See what I'm building next.</h2></div>
-      <a class="site-button site-button--primary" href="https://github.com/Sheekovic" target="_blank" rel="noopener noreferrer">Follow on GitHub <span aria-hidden="true">↗</span></a>
+    <section id="contact" class="lower">
+      <h2>Get in touch<span>.</span></h2>
+      <div><a class="email" href="mailto:sheekovic@gmail.com">sheekovic@gmail.com <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <div class="links"><a href="https://github.com/Sheekovic">GitHub</a><a href="https://www.linkedin.com/in/sheekovic/">LinkedIn</a><a href="https://x.com/Sheekovic">X</a></div>
+      </div>
     </section>
   </main>
-  <script type="module" src="/assets/js/tools.js"></script>
+  <footer class="wrap"><small>© Ahmed F. Wahballah</small><a href="/tools.html">Tools</a><a href="#home">Back to top ↑</a></footer>
 </body>
 </html>

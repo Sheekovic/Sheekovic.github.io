@@ -1,17 +1,8 @@
-# Sheekovic Lab
+# Ahmed F. Wahballah (Sheekovic)
 
-Sheekovic Lab is my personal space for learning in public, testing ideas, and turning small experiments into useful browser tools. The repository is intentionally a living workspace: some pages are polished utilities, while others document things I am currently exploring.
+[My portfolio](https://sheekovic.github.io/) features ja4ke, Proteus Browser, QuiverDL and VibeRa Studio. The homepage is static HTML with a dedicated stylesheet, local fonts, a downloadable CV and structured data. Existing browser utilities remain available under [Tools](https://sheekovic.github.io/tools.html).
 
-The site is built with plain HTML, CSS, and JavaScript, then published as a static artifact on GitHub Pages. Performance, accessibility, and reliability come before adding more features.
-
-## What is here
-
-- A searchable collection of calculators, converters, developer helpers, and media tools.
-- Small personal projects such as AcrossBoard and the YouTube live counter.
-- A shared responsive design system with dark and light themes.
-- A dependency-free static build with link, asset, syntax, secret, and regression checks.
-
-Most tool input is processed in the browser. Features that fetch live data, authenticate with Firebase, or load a documented third-party library necessarily contact an external service.
+Edit the portfolio in `src/pages/index.html` and `src/styles/portfolio.css`. Keep project links and descriptions in sync with the JSON-LD graph. Fonts and their licenses, project logos, artwork, social preview and CV are in `public/portfolio/`.
 
 ## Project structure
 
